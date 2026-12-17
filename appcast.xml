@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- SnapDesk update list. Newest release first. Upload to the SnapDesk-Updates repo (main branch). -->
+<rss version="2.0" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle">
+    <channel>
+        <title>SnapDesk</title>
+        <link>https://raw.githubusercontent.com/Dushan26/SnapDesk-Updates/main/appcast.xml</link>
+        <description>Updates for SnapDesk</description>
+        <language>en</language>
+
+        <item>
+            <title>SnapDesk 0.9.2</title>
+            <pubDate>Thu, 17 Dec 2026 16:25:01 +0000</pubDate>
+            <sparkle:version>3</sparkle:version>
+            <sparkle:shortVersionString>0.9.2</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[
+                <h3>SnapDesk 0.9.2</h3>
+                <ul>
+                    <li><b>Security:</b> other programs can no longer attach a debugger to SnapDesk.</li>
+                    <li><b>Faster copy:</b> screenshots are copied as PNG, made in the background — no freeze on big screens.</li>
+                    <li><b>Less memory:</b> Redact keeps only a few blurred copies while you drag the Strength slider.</li>
+                </ul>
+            ]]></description>
+            <enclosure
+                url="https://github.com/Dushan26/SnapDesk-Updates/releases/download/v0.9.2/SnapDesk-0.9.2.zip"
+                type="application/octet-stream"
+                sparkle:edSignature="dD5ag4wARil5XqHRDlkKCp/GS4ZaxESsK3LDzV6Fqy2SbXJtjwbTPImtYNDi1J5Y0FVkEGwCsgdCBYOTNCUgAA=="
+                length="4253446" />
+        </item>
+
+        <item>
+            <title>SnapDesk 0.9.1</title>
+            <pubDate>Thu, 17 Dec 2026 16:10:19 +0000</pubDate>
+            <sparkle:version>2</sparkle:version>
+            <sparkle:shortVersionString>0.9.1</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[
+                <h3>SnapDesk 0.9.1</h3>
+                <ul>
+                    <li><b>In-app updates:</b> Check for Updates… in the menu, plus a daily automatic check.</li>
+                    <li><b>New ⌘⇧2 toolbar:</b> Area, Window, Full Screen, ratio or exact size, Open in Editor.</li>
+                    <li><b>⌥⇧2 quick tools:</b> draw, highlight, spotlight, redact and add text right on the capture.</li>
+                    <li><b>New app icon.</b></li>
+                    <li>Many refinements and fixes.</li>
+                </ul>
+            ]]></description>
+            <enclosure
+                url="https://github.com/Dushan26/SnapDesk-Updates/releases/download/v0.9.1/SnapDesk-0.9.1.zip"
+                type="application/octet-stream"
+                sparkle:edSignature="rZm1rOxLyb5FGOsyRok4Aw3TTtu4lo8h4QzqVk79hXyvSgRLwC7qq788hm5epoPPs9jFB2FBSNQh78mshfDFAA=="
+                length="4245009" />
+        </item>
+    </channel>
+</rss>
